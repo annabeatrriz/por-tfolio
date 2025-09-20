@@ -1,5 +1,3 @@
-[18:01, 20/09/2025] Camila: # 🌿 Portfólio - Anna Beatriz
-
 <div align="center">
   <img src="https://img.shields.io/badge/Idade-18%20anos-green?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Objetivo-Psicologia-blueviolet?style=for-the-badge" />
