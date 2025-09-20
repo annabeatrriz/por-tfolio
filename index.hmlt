@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio - Anna Beatriz</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, #f0fff4, #ffffff);
+      color: #3a5f3d;
+    }
+    .container {max-width:900px;margin:30px auto;padding:20px;}
+    .card {background:#ffffff;border-radius:12px;padding:20px;box-shadow:0 6px 20px rgba(58,95,61,0.1);margin-bottom:20px;}
+    header {display:flex;gap:18px;align-items:center;margin-bottom:20px;flex-wrap:wrap;}
+    .avatar {width:98px;height:98px;border-radius:14px;background:linear-gradient(135deg,#a8d5ba,#c4f0d2);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:32px;}
+    h1 {margin:0;font-size:22px;}
+    .subtitle {color:#6b8e6c;font-size:14px;}
+    h2 {margin-top:0;color:#4a7c59;font-size:18px;border-bottom:2px dotted #a8d5ba;padding-bottom:4px;}
+    ul {padding-left:20px;line-height:1.5;}
+    p, li {line-height:1.5;}
+    .skills {display:flex;gap:8px;flex-wrap:wrap;}
+    .skill {background:rgba(168,213,186,0.15);padding:6px 10px;border-radius:999px;font-size:13px;color:#3a5f3d;display:flex;align-items:center;gap:6px;}
+    .contact a {color:#4a7c59;text-decoration:none;}
+    .contact a:hover {text-decoration:underline;}
+    .btn {display:inline-block;padding:10px 14px;border-radius:8px;background:#4a7c59;color:white;text-decoration:none;font-weight:600;margin-top:8px;}
+    .icon {color:#4a7c59;}
+    .grid {display:grid;grid-template-columns:1fr 320px;gap:18px;}
+
+    /* Responsivo */
+    @media (max-width:768px) {
+      .grid {grid-template-columns:1fr;}
+      header {flex-direction: column;align-items:center;text-align:center;}
+      .avatar {margin-bottom:10px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">AB</div>
+      <div>
+        <h1>Anna Beatriz Soares Gomes de Souza <span style="font-size:13px;color:#6b8e6c">• 18 anos</span></h1>
+        <div class="subtitle">Estudante — 3º ano do Ensino Médio • Aspirante a Psicologia</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <div class="card">
+          <h2>Sobre mim</h2>
+          <p>Sou Anna Beatriz, tenho 18 anos e estou cursando o 3º ano do Ensino Médio. Nos meus momentos livres <i class="fas fa-music icon"></i> toco órgão, <i class="fas fa-dumbbell icon"></i> pratico exercícios físicos, <i class="fas fa-book icon"></i> leio e <i class="fas fa-paint-brush icon"></i> pinto — atividades que equilibram meus estudos e meu lazer.</p>
+        </div>
+
+        <div class="card">
+          <h2>Objetivo</h2>
+          <p>Ingressar em uma faculdade privada de Psicologia e iniciar a carreira em Recursos Humanos para adquirir experiência prática. Futuramente, direcionar minha trajetória para Psicologia Judiciária e pós-graduação em Direito.</p>
+        </div>
+
+        <div class="card">
+          <h2>Plano de estudos</h2>
+          <ul>
+            <li><i class="fas fa-school icon"></i> Ensino Médio — 3º ano (em curso)</li>
+            <li><i class="fas fa-pencil-alt icon"></i> Curso preparatório para ENEM — aulas aos sábados</li>
+            <li><i class="fas fa-book-reader icon"></i> Estudo em casa para reforço de conteúdos com dificuldade</li>
+            <li><i class="fas fa-graduation-cap icon"></i> Graduação em Psicologia e pós-graduação em Direito</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Competências</h2>
+          <div class="skills">
+            <span class="skill"><i class="fas fa-pen icon"></i> Comunicação escrita</span>
+            <span class="skill"><i class="fas fa-calendar-alt icon"></i> Organização</span>
+            <span class="skill"><i class="fas fa-heart icon"></i> Empatia</span>
+            <span class="skill"><i class="fas fa-users icon"></i> Trabalho em equipe</span>
+            <span class="skill"><i class="fas fa-book icon"></i> Disciplina de estudos</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Interesses</h2>
+          <ul>
+            <li><i class="fas fa-music icon"></i> Tocar órgão</li>
+            <li><i class="fas fa-dumbbell icon"></i> Exercícios físicos</li>
+            <li><i class="fas fa-book icon"></i> Leitura</li>
+            <li><i class="fas fa-paint-brush icon"></i> Pintura</li>
+          </ul>
+        </div>
+      </main>
+
+      <aside>
+        <div class="card contact">
+          <h2>Contato</h2>
+          <p>📧 <a href="mailto:Beatriz.sgsouzza@gmail.com">Beatriz.sgsouzza@gmail.com</a></p>
+          <p>📱 +55 11 94508-2667</p>
+          <p>📍 São Paulo - SP, Brasil</p>
+          <a class="btn" href="#" onclick="window.print();return false">Imprimir / Salvar PDF</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+      </html>
